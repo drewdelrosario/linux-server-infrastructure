@@ -81,7 +81,7 @@ The DNS server successfully resolves www.home.arpa to 192.168.8.3 when queried d
 
 ```
 dns/
-│   README.md
+├── README.md
 │
 ├── config/
 │   ├── bind/
