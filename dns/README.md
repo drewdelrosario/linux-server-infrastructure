@@ -34,7 +34,7 @@ Before restarting the service, validate the BIND9 configuration syntax and DNS z
 sudo named-checkconf
 ```
 
-![check configuration](screenshots/06-named-checkconf.png)
+![check configuration](./screenshots/07-named-checkconf.png)
 
 If the command completes without producing output, the configuration syntax is valid.
 
@@ -44,7 +44,7 @@ If the command completes without producing output, the configuration syntax is v
 sudo named-checkzone home.arpa /etc/bind/home.arpa
 ```
 
-![check zone](screenshots/07-named-checkzone.png)
+![check zone](./screenshots/08-named-checkzone.png)
 
 A successful validation should return an OK status, indicating that the zone file is valid.
 
@@ -57,7 +57,7 @@ sudo systemctl restart bind9
 sudo systemctl status bind9
 ```
 
-![restart bind9 service](screenshots/08-restart-bind.png)
+![restart bind9 service](./screenshots/09-restart-bind.png)
 
 Verify that the service is active and running.
 
@@ -73,7 +73,7 @@ This command queries the DNS server at 192.168.8.3 for the IPv4 address (A recor
 
 #### Results
 
-![DNS resolution test from Windows 11](screenshots/09-verify-functionality.png)
+![DNS resolution test from Windows 11](./screenshots/10-verify-functionality.png)
 
 The DNS server successfully resolves www.home.arpa to 192.168.8.3 when queried directly from the Windows 11 client. This confirms that the server is responding to DNS queries and returning the expected A record.
 
