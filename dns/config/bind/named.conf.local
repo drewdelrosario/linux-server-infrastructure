@@ -1,0 +1,9 @@
+//
+// Do any local configuration here
+//
+
+zone "home.arpa." {
+	type master;
+	file "/etc/bind/home.arpa";
+};
+
