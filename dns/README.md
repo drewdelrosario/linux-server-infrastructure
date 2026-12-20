@@ -71,7 +71,7 @@ Resolve-DnsName www.home.arpa -Type A -Server 192.168.8.3
 
 This command queries the DNS server at 192.168.8.3 for the IPv4 address (A record) of www.home.arpa.
 
-#### Results
+**Results**
 
 ![DNS resolution test from Windows 11](./screenshots/10-verify-functionality.png)
 

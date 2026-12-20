@@ -189,7 +189,7 @@ The following commands can help investigate DNS server issues:
 | `sudo named-checkconf` | Validates BIND9 configuration syntax. |
 | `sudo named-checkzone home.arpa /etc/bind/home.arpa` | Validates the DNS zone file. |
 | `ip address` | Displays network interfaces and assigned IP addresses. |
-| `sudo ss -tulpn | grep :53` | Checks whether a process is listening on DNS port 53. |
+| `sudo ss -tulpn \| grep :53` | Checks whether a process is listening on DNS port 53. |
 | `sudo ufw status` | Checks UFW firewall status and rules. |
 
 ## References
