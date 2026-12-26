@@ -38,43 +38,77 @@ Together, these servers provide name resolution and HTTP access to the applicati
 
 ```text
 .
-├── dns/
-│   ├── config/
-│   │   ├── bind/
+├── assets
+│   └── architecture
+│       └── request-flow.png
+├── dns
+│   ├── config
+│   │   ├── bind
 │   │   │   ├── home.arpa
 │   │   │   ├── named.conf
 │   │   │   ├── named.conf.local
 │   │   │   ├── named.conf.options
 │   │   │   └── named.conf.root-hints
-│   │   └── netplan/
+│   │   └── netplan
 │   │       └── 01-netcfg.yaml
-│   ├── docs/
+│   ├── docs
 │   │   ├── configuration.md
 │   │   ├── installation.md
 │   │   └── troubleshooting.md
-│   ├── screenshots/
-│   └── README.md
-│
-├── web/
-│   ├── configs/
-│   │   ├── netplan/
-│   │   │   └── 01-netcfg.yaml
-│   │   └── nginx/
-│   │       ├── nginx.conf
-│   │       ├── sites-available/
-│   │       │   ├── bayanlink
-│   │       │   └── default
-│   │       └── sites-enabled/
-│   │           └── bayanlink
-│   ├── docs/
-│   │   ├── configuration.md
-│   │   ├── installation.md
-│   │   └── troubleshooting.md
-│   ├── screenshots/
-│   └── README.md
-│
+│   ├── README.md
+│   └── screenshots
+│       ├── 01-os-installation.png
+│       ├── 02-static-ip-conf.png
+│       ├── 03-verify-static-ip-address.png
+│       ├── 04-install-bind9.png
+│       ├── 05-add-zone-entry.png
+│       ├── 06-create-zone-file.png
+│       ├── 07-named-checkconf.png
+│       ├── 08-named-checkzone.png
+│       ├── 09-restart-bind.png
+│       └── 10-verify-functionality.png
 ├── LICENSE
-└── README.md
+├── README.md
+└── web
+    ├── configs
+    │   ├── netplan
+    │   │   └── 01-netcfg.yaml
+    │   └── nginx
+    │       ├── nginx.conf
+    │       ├── sites-available
+    │       │   ├── bayanlink
+    │       │   └── default
+    │       └── sites-enabled
+    │           └── bayanlink
+    ├── docs
+    │   ├── configuration.md
+    │   ├── installation.md
+    │   └── troubleshooting.md
+    ├── README.md
+    └── screenshots
+        ├── 01-os-installation.png
+        ├── 02-install-docker-public-key.png
+        ├── 03-cat-public-key.png
+        ├── 04-add-apt-docker-repo-entry.png
+        ├── 05-verify-docker-entry.png
+        ├── 06-apt-update.png
+        ├── 07-install-docker.png
+        ├── 08-check-status.png
+        ├── 09-docker-pull.png
+        ├── 10-view-local-docker-images.png
+        ├── 11-mistake1.png
+        ├── 12-fix-for-mistake1-p1.png
+        ├── 13-fix-for-mistake1-p2.png
+        ├── 14-fix-for-mistake1-p3.png
+        ├── 15-retry-and-check-logs.png
+        ├── 16-install-nginx.png
+        ├── 17-check-nginx-status.png
+        ├── 18-nginx-config.png
+        ├── 19-nginx-config2.png
+        ├── 20-nginx-config-test.png
+        ├── 21-web-hosting-test.png
+        ├── 22-edit-preferred-dns.png
+        └── 23-verify-functionality.png
 ```
 
 ## Documentation

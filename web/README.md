@@ -116,7 +116,6 @@ web/
     ├── 07-install-docker.png
     ├── 08-check-status.png
     ├── 09-docker-pull.png
-    ├── 09-docker-test (unused).png
     ├── 10-view-local-docker-images.png
     ├── 11-mistake1.png
     ├── 12-fix-for-mistake1-p1.png
