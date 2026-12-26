@@ -45,12 +45,12 @@ The current network addressing is as follows:
 - **DNS Server (`dns01`)** — BIND9 operates as the authoritative name server for `home.arpa`. It maintains DNS records for hosts within the private network, including the record mapping `www.home.arpa` to `ws01`.
 - **Container Runtime (`ws01`)** — Docker runs the containerized Node.js application, with the application port `3000` published on the host.
 - **Reverse Proxy (`ws01`)** — Nginx listens for incoming HTTP requests on port `80` and forwards them to the application running on `localhost:3000`.
-- **Client** — A Windows 11 machine connected to the private network uses `dns01` for hostname resolution and accesses the application through a web browser.
+- **Client** — A client machine connected to the private network uses `dns01` for hostname resolution and accesses the application through a web browser or command-line tools.
 
 ## Project Structure
 
 ```text
-.
+linux-server-infrastructure/
 ├── assets
 │   └── architecture
 │       └── request-flow.png
