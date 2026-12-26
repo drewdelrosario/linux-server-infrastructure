@@ -98,7 +98,7 @@ sudo systemctl restart bind9
 **Test the DNS server directly from the Windows client:**
 
 ```powershell
-Resolve-DnsName www.home.arpa -Type A -Server 192.168.8.3
+Resolve-DnsName www.home.arpa -Type A -Server 192.168.1.2
 ```
 
 **Possible causes:**
@@ -125,10 +125,10 @@ Resolve-DnsName www.home.arpa -Type A -Server 192.168.8.3
 3. Check that the client can reach the DNS server:
 
    ```powershell
-   ping 192.168.8.3
+   ping 192.168.1.2
    ```
 
-4. Confirm that the DNS query is directed to `192.168.8.3`.
+4. Confirm that the DNS query is directed to `192.168.1.2`.
 5. Review the `home.arpa` zone file and confirm that the requested record exists.
 6. Check firewall rules to ensure DNS traffic is allowed over both UDP and TCP port 53.
 
@@ -147,8 +147,8 @@ sudo nano /etc/bind/home.arpa
 For example, the expected records in this setup are:
 
 ```dns
-ns1 IN A 192.168.8.3
-www IN A 192.168.8.4
+ns1 IN A 192.168.1.2
+www IN A 192.168.1.11
 ```
 
 **Possible causes:**
@@ -175,7 +175,7 @@ www IN A 192.168.8.4
 5. Query the DNS server directly again:
 
    ```powershell
-   Resolve-DnsName www.home.arpa -Type A -Server 192.168.8.3
+   Resolve-DnsName www.home.arpa -Type A -Server 192.168.1.2
    ```
 
 ## 6. Additional Diagnostic Commands

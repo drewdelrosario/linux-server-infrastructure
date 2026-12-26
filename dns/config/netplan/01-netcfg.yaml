@@ -2,14 +2,14 @@ network:
   ethernets:
     ens33:
       addresses:
-        - 192.168.8.3/24
+        - 192.168.1.2/24
       nameservers:
         addresses:
           - 8.8.8.8
           - 1.1.1.1
       routes:
         - to: default
-          via: 192.168.8.1
+          via: 192.168.1.1
 
       dhcp6: true
       match:

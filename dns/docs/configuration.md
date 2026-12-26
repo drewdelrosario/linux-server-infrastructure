@@ -142,9 +142,9 @@ $TTL 3600
 
 @   IN  NS  ns1.home.arpa.
 
-ns1 IN  A   192.168.8.3
+ns1 IN  A   192.168.1.2
 
-www IN  A   192.168.8.4
+www IN  A   192.168.1.11
 ```
 
 The zone file defines the authoritative information for `home.arpa`, including its SOA record, NS record, and host address records.
@@ -176,16 +176,16 @@ The NS record identifies `ns1.home.arpa` as the authoritative name server for th
 **A Records**
 
 ```dns
-ns1 IN A 192.168.8.3
-www IN A 192.168.8.4
+ns1 IN A 192.168.1.2
+www IN A 192.168.1.11
 ```
 
 A records map hostnames to IPv4 addresses.
 
 | Hostname | IPv4 Address | Purpose |
 |---|---|---|
-| `ns1.home.arpa` | `192.168.8.3` | DNS server |
-| `www.home.arpa` | `192.168.8.4` | Web server |
+| `ns1.home.arpa` | `192.168.1.2` | DNS server |
+| `www.home.arpa` | `192.168.1.11` | Web server |
 
 The `$TTL 3600` directive sets the default Time to Live (TTL) of records in the zone to 3600 seconds, or one hour. This determines how long DNS records can be cached before they need to be queried again.
 

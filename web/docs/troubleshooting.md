@@ -264,7 +264,7 @@ getent hosts www.home.arpa
 **Query the DNS server directly:**
 
 ```bash
-dig @192.168.8.3 www.home.arpa
+dig @192.168.1.2 www.home.arpa
 ```
 
 **Possible causes:**
@@ -279,7 +279,7 @@ dig @192.168.8.3 www.home.arpa
 1. Verify that the DNS server contains the expected record:
 
    ```text
-   www.home.arpa -> 192.168.8.4
+   www.home.arpa -> 192.168.1.11
    ```
 
 2. Confirm that the client is using the intended DNS server:
@@ -291,7 +291,7 @@ dig @192.168.8.3 www.home.arpa
 3. Check that the DNS server is reachable:
 
    ```bash
-   ping -c 4 192.168.8.3
+   ping -c 4 192.168.1.2
    ```
 
 4. Verify that the Nginx virtual host uses the correct hostname:
@@ -331,7 +331,7 @@ The following commands can help investigate web server issues:
 | `ip address` | Displays network interfaces and assigned IP addresses. |
 | `ip route` | Displays the routing table. |
 | `getent hosts www.home.arpa` | Checks hostname resolution. |
-| `dig @192.168.8.3 www.home.arpa` | Queries the DNS server directly. |
+| `dig @192.168.1.2 www.home.arpa` | Queries the DNS server directly. |
 | `curl -I http://localhost:3000` | Tests the application directly. |
 | `curl -I http://www.home.arpa` | Tests the website through Nginx. |
 | `sudo ufw status` | Checks UFW firewall status and rules. |

@@ -23,7 +23,7 @@ The server uses the following network configuration:
 | Setting | Value |
 |---|---|
 | Hostname | `dns01` |
-| Static IP address | `192.168.8.3` |
+| Static IP address | `192.168.1.2` |
 
 Ubuntu Server uses Netplan to manage network configuration.
 
@@ -76,10 +76,10 @@ ip address
 ![Verify Static IP](../screenshots/03-verify-static-ip-address.png)
 
 ```text
-inet 192.168.8.3/24 brd 192.168.8.255 scope global ens33
+inet 192.168.1.2/24 brd 192.168.1.255 scope global ens33
 ```
 
-The output confirms that the static IP address `192.168.8.3/24` has been successfully assigned to the `ens33` network interface. The `/24` prefix indicates the subnet mask (`255.255.255.0`), while `192.168.8.255` is the broadcast address.
+The output confirms that the static IP address `192.168.1.2/24` has been successfully assigned to the `ens33` network interface. The `/24` prefix indicates the subnet mask (`255.255.255.0`), while `192.168.1.255` is the broadcast address.
 
 ## 3. Install BIND9
 

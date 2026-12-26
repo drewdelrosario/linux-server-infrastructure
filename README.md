@@ -6,6 +6,19 @@ This project is a small Linux server infrastructure built on a private network u
 
 Together, these servers provide name resolution and HTTP access to the application through `www.home.arpa`, allowing clients within the private network to access the hosted application using a hostname instead of an IP address.
 
+## Network Environment Update
+
+The network environment was updated during the development of this project. The original subnet, `192.168.8.0/24`, was replaced with `192.168.1.0/24`. The server IP assignments were also updated to reflect the new network configuration.
+
+The current network addressing is as follows:
+
+| Component | Hostname | IP Address |
+|---|---|---|
+| DNS Server | `ns1.home.arpa` | `192.168.1.2` |
+| Web Server | `www.home.arpa` | `192.168.1.11` |
+
+**Note:** The current configuration and IP addresses documented in this repository reflect the updated network environment. Some screenshots and visual references are outdated and still show the previous `192.168.8.0/24` network configuration. They are retained for documentation purposes, so keep this in mind when comparing the screenshots with the current configuration.
+
 ## Objectives
 
 - Deploy and configure an authoritative DNS server using BIND9.
@@ -20,8 +33,8 @@ Together, these servers provide name resolution and HTTP access to the applicati
 
 | Server | OS | Role | IP Address | Services |
 |---|---|---|---|---|
-| `dns01` | Ubuntu Server | Authoritative DNS for `home.arpa` | `192.168.8.3` | BIND9 |
-| `ws01` | Ubuntu Server | Application host and reverse proxy | `192.168.8.4` | Docker, Nginx |
+| `dns01` | Ubuntu Server | Authoritative DNS for `home.arpa` | `192.168.1.2` | BIND9 |
+| `ws01` | Ubuntu Server | Application host and reverse proxy | `192.168.1.11` | Docker, Nginx |
 
 **Request flow**
 

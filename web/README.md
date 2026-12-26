@@ -4,6 +4,8 @@
 
 `ws01` is an Ubuntu Server machine running Docker and Nginx, configured to host a containerized Node.js application within the private `home.arpa` homelab network. The Node.js application runs locally on port `3000` inside a Docker container, while Nginx acts as a reverse proxy, accepting HTTP requests on port `80` and forwarding them to the locally hosted application.
 
+> **Documentation Notice**: Some screenshots in this section reflect the previous network configuration (192.168.8.0/24). The current environment uses 192.168.1.0/24. Refer to the root README for the updated network addressing.
+
 ## Objectives
 
 - Install and configure Docker on Ubuntu Server

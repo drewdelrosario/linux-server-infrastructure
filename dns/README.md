@@ -4,6 +4,8 @@
 
 `dns01` is an Ubuntu Server machine running BIND9, configured to serve as the authoritative DNS server for the private `home.arpa` zone. It resolves domain names within the homelab network, including `www.home.arpa`, which points to the web server hosting the containerized application.
 
+> **Documentation Notice**: Some screenshots in this section reflect the previous network configuration (192.168.8.0/24). The current environment uses 192.168.1.0/24. Refer to the root README for the updated network addressing.
+
 ## Objectives
 
 - Install and run BIND9 on Ubuntu Server
@@ -66,16 +68,16 @@ Verify that the service is active and running.
 From a Windows 11 client, query the DNS server directly using PowerShell.
 
 ```powershell
-Resolve-DnsName www.home.arpa -Type A -Server 192.168.8.3
+Resolve-DnsName www.home.arpa -Type A -Server 192.168.1.2
 ```
 
-This command queries the DNS server at 192.168.8.3 for the IPv4 address (A record) of www.home.arpa.
+This command queries the DNS server at 192.168.1.2 for the IPv4 address (A record) of www.home.arpa.
 
 **Results**
 
 ![DNS resolution test from Windows 11](./screenshots/10-verify-functionality.png)
 
-The DNS server successfully resolves www.home.arpa to 192.168.8.3 when queried directly from the Windows 11 client. This confirms that the server is responding to DNS queries and returning the expected A record.
+The DNS server successfully resolves www.home.arpa to 192.168.1.2 when queried directly from the Windows 11 client. This confirms that the server is responding to DNS queries and returning the expected A record.
 
 ## Project Structure
 
